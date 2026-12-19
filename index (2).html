@@ -1,0 +1,1022 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#020817">
+<title>WARNETOPIA - Jasa Joki Roblox</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #020817;
+  color: white;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 15% 15%, #004ba855, transparent 40%),
+    radial-gradient(ellipse at 85% 65%, #0066cc44, transparent 40%),
+    linear-gradient(135deg, #020817, #061b3b, #020817);
+}
+
+.background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(#078cff12 1px, transparent 1px),
+    linear-gradient(90deg, #078cff12 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #03132bed;
+  border-bottom: 1px solid #008cff;
+  padding: 17px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 0 20px #008cff66;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  color: white;
+  text-shadow: 0 0 12px #008cff;
+}
+
+.logo span {
+  color: #00c8ff;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #00d5ff;
+  text-shadow: 0 0 12px #00aaff;
+}
+
+/* HERO */
+
+.hero {
+  text-align: center;
+  padding: 90px 20px 75px;
+  background:
+    radial-gradient(ellipse at top, #075bb555, transparent 65%);
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: auto;
+  animation: muncul 1s ease;
+}
+
+.tag {
+  display: inline-block;
+  padding: 9px 22px;
+  border: 1px solid #00baff;
+  border-radius: 30px;
+  color: #00d5ff;
+  background: #007bff22;
+  box-shadow: 0 0 15px #008cff66;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 75px);
+  font-weight: 900;
+  line-height: 1.15;
+  text-shadow: 0 0 15px #007bff, 0 0 35px #007bff;
+}
+
+.hero h1 span {
+  color: #00c8ff;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 22px auto;
+  color: #d4eaff;
+  font-size: 17px;
+}
+
+.slogan {
+  color: #00d5ff;
+  font-size: clamp(16px, 2.5vw, 24px);
+  font-weight: 900;
+  margin: 25px 0 35px;
+  text-shadow: 0 0 15px #00aaff;
+  letter-spacing: 1px;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 15px 45px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #006eff, #00cfff);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 20px #008cff, 0 0 40px #008cff55;
+  transition: .3s;
+}
+
+.hero-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #00cfff;
+}
+
+/* SECTION */
+
+section {
+  padding: 55px 4%;
+  scroll-margin-top: 85px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: clamp(25px, 4vw, 38px);
+  font-weight: 900;
+  text-shadow: 0 0 15px #007bff;
+}
+
+.section-title span {
+  color: #00c8ff;
+}
+
+.section-desc {
+  text-align: center;
+  color: #c3d8ef;
+  margin: 8px auto 35px;
+  max-width: 750px;
+}
+
+/* PACKAGES */
+
+.packages {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.category {
+  position: relative;
+  background: linear-gradient(145deg, #0b2b55, #04152e);
+  border: 1px solid #078cff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 15px #087fff55,
+              inset 0 0 20px #008cff12;
+  transition: .3s;
+}
+
+.category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #008cff99;
+}
+
+.category-title {
+  padding: 17px;
+  font-size: 18px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #075bb5, #06305e);
+  border-bottom: 1px solid #168dff;
+  text-shadow: 0 0 10px #00aaff;
+}
+
+.package {
+  padding: 16px;
+  border-bottom: 1px solid #294b72;
+}
+
+.package h3 {
+  color: #48c4ff;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.package p {
+  color: #d2e2f5;
+  font-size: 13px;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.price strong {
+  font-size: 21px;
+  color: white;
+  text-shadow: 0 0 10px #008cff;
+}
+
+.choose-btn {
+  background: linear-gradient(90deg, #007bff, #00baff);
+  color: white;
+  border: 1px solid #42d7ff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 12px #008cff66;
+  transition: .3s;
+}
+
+.choose-btn:hover {
+  box-shadow: 0 0 20px #00cfff;
+  transform: scale(1.04);
+}
+
+.note {
+  padding: 14px;
+  background: #061a35;
+  color: #d1e5ff;
+  font-size: 12px;
+  border-top: 1px solid #087fff55;
+}
+
+/* ORDER FORM */
+
+.order {
+  display: none;
+  max-width: 1100px;
+  margin: 10px auto;
+  padding: 25px;
+  background: linear-gradient(145deg, #102c55, #04152e);
+  border: 1px solid #168dff;
+  border-radius: 18px;
+  box-shadow: 0 0 25px #008cff66;
+}
+
+.order h2 {
+  color: #49bdff;
+  margin-bottom: 20px;
+  text-shadow: 0 0 12px #008cff;
+}
+
+.order-layout {
+  display: grid;
+  grid-template-columns: 235px 1fr;
+  gap: 20px;
+}
+
+.order-info {
+  background: #06172f;
+  border: 1px solid #087fff;
+  border-radius: 10px;
+  padding: 16px;
+  line-height: 2.2;
+  overflow-wrap: anywhere;
+}
+
+.order-info h3 {
+  color: #55c5ff;
+  border-bottom: 1px solid #168dff;
+  margin-bottom: 10px;
+}
+
+.order label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin: 12px 0 5px;
+}
+
+.order input,
+.order textarea {
+  width: 100%;
+  padding: 12px;
+  background: #0a2245;
+  border: 1px solid #168dff;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+}
+
+.order input:focus,
+.order textarea:focus {
+  outline: 1px solid #00baff;
+  box-shadow: 0 0 10px #008cff55;
+}
+
+.order textarea {
+  height: 85px;
+  resize: vertical;
+}
+
+.qris-note {
+  text-align: center;
+  color: #00d5ff;
+  font-weight: bold;
+  background: #061a37;
+  border: 1px solid #008fff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+  box-shadow: 0 0 10px #008cff33;
+}
+
+.order button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 15px;
+  background: linear-gradient(90deg, #007bff, #00baff);
+  font-size: 15px;
+  box-shadow: 0 0 15px #008cff66;
+}
+
+.back-btn,
+.cancel-btn {
+  width: 49%;
+  margin-top: 10px;
+}
+
+.back-btn {
+  background: #075ba8;
+}
+
+.cancel-btn {
+  background: #52647a;
+}
+
+.order button:hover {
+  filter: brightness(1.2);
+}
+
+/* RULES AND CONTACT */
+
+.bottom-grid {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+.rules,
+.contact {
+  background: linear-gradient(145deg, #102c55, #04152e);
+  border: 1px solid #168dff;
+  border-radius: 16px;
+  padding: 23px;
+  box-shadow: 0 0 15px #008cff44;
+}
+
+.rules h3,
+.contact h3 {
+  color: #55c5ff;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #008cff;
+}
+
+.rules ul {
+  list-style: none;
+}
+
+.rules li {
+  color: #d4e5f8;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.rules li::before {
+  content: "✔ ";
+  color: #20e68a;
+  font-weight: bold;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: #d2e5fa;
+  font-size: 14px;
+  margin: 12px 0;
+}
+
+.contact-btn {
+  display: inline-block;
+  padding: 13px 28px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #007bff, #00baff);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+  box-shadow: 0 0 15px #008cff;
+  transition: .3s;
+}
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px #00cfff;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: #010916;
+  border-top: 1px solid #087fff;
+  box-shadow: 0 -5px 20px #008cff22;
+}
+
+footer h2 {
+  color: #00baff;
+  font-size: 30px;
+  text-shadow: 0 0 15px #008cff;
+}
+
+footer p {
+  color: #b9cee5;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* ANIMATION */
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:750px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 8px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 75px 18px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .packages {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .order-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order {
+    padding: 16px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .hero-btn {
+    width: 90%;
+    font-size: 16px;
+  }
+}
+
+@media(min-width:751px) and (max-width:1000px) {
+  .packages {
+    gap: 10px;
+  }
+
+  .category-title {
+    font-size: 15px;
+  }
+
+  .package {
+    padding: 11px;
+  }
+
+  .choose-btn {
+    padding: 8px;
+    font-size: 11px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+  <div class="logo">WARNE<span>TOPIA</span></div>
+
+  <nav>
+    <a href="#home">⌂ Home</a>
+    <a href="#layananSection">☷ Layanan</a>
+    <a href="#aturan">ⓘ Aturan</a>
+    <a href="#kontak">☏ Kontak</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="tag">✦ ROBLOX JOCKEY SERVICE ✦</div>
+
+    <h1>WELCOME TO<br><span>WARNETOPIA</span></h1>
+
+    <p>
+      Selamat datang di Warnetopia! Solusi terbaik untuk
+      membantu mengembangkan, mempercantik, dan
+      meningkatkan warnet Roblox kamu.
+    </p>
+
+    <div class="slogan">
+      YOUR PROGRESS, OUR RESPONSIBILITY!
+    </div>
+
+    <a href="#layananSection" class="hero-btn">
+      🛒 MULAI PESAN
+    </a>
+
+  </div>
+</div>
+
+<!-- LAYANAN -->
+
+<section id="layananSection">
+
+  <h2 class="section-title">
+    OUR <span>SERVICES</span>
+  </h2>
+
+  <p class="section-desc">
+    Pilih layanan joki sesuai kebutuhanmu.
+    Tersedia berbagai pilihan paket dengan harga yang sudah ditentukan.
+  </p>
+
+  <div class="packages">
+
+    <!-- DEKORASI -->
+
+    <div class="category">
+
+      <div class="category-title">
+        🎀 1. JOKI DEKORASI
+      </div>
+
+      <div class="package">
+        <h3>BASIC</h3>
+        <p>Merapikan tata letak dekorasi.</p>
+        <div class="price">
+          <strong>10K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki Dekorasi','Basic','10K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+      <div class="package">
+        <h3>PREMIUM</h3>
+        <p>Membuat tata letak warnet dan dekorasi aesthetic khusus 1 lantai saja.</p>
+        <div class="price">
+          <strong>15K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki Dekorasi','Premium','15K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+      <div class="package">
+        <h3>FULL PREMIUM</h3>
+        <p>Membuat tata letak warnet dan dekorasi aesthetic lantai 1, 2, dan 3.</p>
+        <div class="price">
+          <strong>40K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki Dekorasi','Full Premium','40K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- AFK -->
+
+    <div class="category">
+
+      <div class="category-title">
+        ⏰ 2. JOKI AFK
+      </div>
+
+      <div class="package">
+        <h3>AFK 1 JAM</h3>
+        <p>Jasa AFK selama 1 jam.</p>
+        <div class="price">
+          <strong>5K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki AFK','1 Jam','5K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+      <div class="package">
+        <h3>AFK 2 JAM</h3>
+        <p>Jasa AFK selama 2 jam.</p>
+        <div class="price">
+          <strong>10K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki AFK','2 Jam','10K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+      <div class="note">
+        Catatan: AFK dilakukan di Rockaway jika ingin lebih lama lagi untuk jam AFK-nya.
+      </div>
+
+    </div>
+
+    <!-- UPGRADE -->
+
+    <div class="category">
+
+      <div class="category-title">
+        👑 3. JOKI UPGRADE WARNET
+      </div>
+
+      <div class="package">
+        <h3>UPGRADE 1 JAM</h3>
+        <p>Jasa upgrade warnet selama 1 jam.</p>
+        <div class="price">
+          <strong>10K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki Upgrade Warnet','1 Jam','10K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+      <div class="package">
+        <h3>UPGRADE 2 JAM</h3>
+        <p>Jasa upgrade warnet selama 2 jam.</p>
+        <div class="price">
+          <strong>17K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki Upgrade Warnet','2 Jam','17K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+      <div class="package">
+        <h3>UPGRADE 3 JAM</h3>
+        <p>Jasa upgrade warnet selama 3 jam.</p>
+        <div class="price">
+          <strong>25K</strong>
+          <button class="choose-btn"
+          onclick="pilihPaket('Joki Upgrade Warnet','3 Jam','25K')">
+            PILIH PAKET ➜
+          </button>
+        </div>
+      </div>
+
+      <div class="note">
+        Catatan: Untuk 1 jam dan 2 jam gratis merapikan tata letak PC dan konsol.
+        Untuk 3 jam selanjutnya merapikan tata letak PC, konsol, dan dekorasi.
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="note" style="margin-top:20px;border-radius:10px">
+    📌 Jika ingin request di luar daftar harga,
+    silakan langsung chat admin terlebih dahulu (DM).
+  </div>
+
+</section>
+
+<!-- FORM PEMESANAN -->
+
+<section id="formSection" style="padding-top:0">
+
+  <div class="order" id="orderFormBox">
+
+    <h2>📋 FORM PEMESANAN</h2>
+
+    <div class="order-layout">
+
+      <div class="order-info">
+        <h3>DETAIL PESANAN</h3>
+        Layanan: <span id="selectedLayanan">-</span><br>
+        Paket: <span id="selectedPaket">-</span><br>
+        Harga: <span id="selectedHarga">-</span>
+      </div>
+
+      <div>
+
+        <form id="customerForm">
+
+          <label for="nama">Nama Roblox:</label>
+          <input
+            type="text"
+            id="nama"
+            placeholder="Masukkan nama Roblox kamu"
+            required
+          >
+
+          <label for="username">Username Roblox:</label>
+          <input
+            type="text"
+            id="username"
+            placeholder="Masukkan username Roblox kamu"
+            required
+          >
+
+          <label>Metode Pembayaran:</label>
+          <input type="text" value="QRIS" readonly>
+
+          <div class="qris-note">
+            QRIS NANTI DI KIRIM SAMA ADMIN
+          </div>
+
+          <label for="catatan">
+            Catatan / Tambahan untuk Admin:
+          </label>
+
+          <textarea
+            id="catatan"
+            placeholder="Tuliskan request atau tambahan khusus untuk admin..."
+          ></textarea>
+
+          <button type="submit" class="submit-btn">
+            ➤ KIRIM PESAN KE ADMIN
+          </button>
+
+        </form>
+
+        <button type="button"
+          class="back-btn"
+          onclick="kembaliKePaket()">
+          ← KEMBALI KE DAFTAR PAKET
+        </button>
+
+        <button type="button"
+          class="cancel-btn"
+          onclick="batalkanPesanan()">
+          BATAL PEMESANAN
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ATURAN DAN KONTAK -->
+
+<section id="aturan">
+
+  <div class="bottom-grid">
+
+    <div class="rules">
+
+      <h3>🛡 RULES & TERMS</h3>
+
+      <ul>
+        <li>Pastikan semua detail pesanan sudah benar.</li>
+        <li>Jangan masuk ke dalam game Roblox saat akun sedang dalam proses joki.</li>
+        <li>Jangan menabrak atau mengganggu akun yang sedang dikerjakan.</li>
+        <li>Jika akun ditabrak atau proses joki terganggu oleh pihak lain, pengerjaan dapat dihentikan.</li>
+        <li>Request tambahan di luar daftar harga wajib dikonsultasikan kepada admin.</li>
+        <li>Harap bersabar selama proses pengerjaan berlangsung.</li>
+        <li>Pastikan komunikasi dengan admin tetap berjalan dengan baik.</li>
+        <li>Jangan mengirimkan password atau kode verifikasi Roblox.</li>
+      </ul>
+
+    </div>
+
+    <div class="contact" id="kontak">
+
+      <h3>🎧 NEED HELP? CONTACT US!</h3>
+
+      <p>
+        Masih bingung memilih layanan?<br>
+        Punya request khusus di luar daftar harga?<br>
+        Jangan ragu menghubungi admin Warnetopia.
+      </p>
+
+      <a href="https://wa.me/6283192588674"
+         class="contact-btn"
+         target="_blank"
+         rel="noopener noreferrer">
+        CHAT ADMIN
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <h2>WARNETOPIA</h2>
+  <p>Your Progress, Our Responsibility!</p>
+  <p>© 2026 Warnetopia. All Rights Reserved.</p>
+</footer>
+
+<script>
+"use strict";
+
+let layananDipilih = "";
+let paketDipilih = "";
+let hargaDipilih = "";
+
+// NOMOR WHATSAPP ADMIN
+const ADMIN_WA = "6283192588674";
+
+function pilihPaket(layanan, paket, harga) {
+
+  layananDipilih = layanan;
+  paketDipilih = paket;
+  hargaDipilih = harga;
+
+  document.getElementById("selectedLayanan").textContent = layanan;
+  document.getElementById("selectedPaket").textContent = paket;
+  document.getElementById("selectedHarga").textContent = harga;
+
+  document.getElementById("layananSection").style.display = "none";
+
+  const formBox = document.getElementById("orderFormBox");
+  formBox.style.display = "block";
+
+  document.getElementById("formSection").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+function kembaliKePaket() {
+
+  document.getElementById("orderFormBox").style.display = "none";
+  document.getElementById("layananSection").style.display = "block";
+
+  document.getElementById("layananSection").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+function batalkanPesanan() {
+
+  if (confirm("Apakah kamu yakin ingin membatalkan pesanan?")) {
+
+    document.getElementById("customerForm").reset();
+
+    document.getElementById("orderFormBox").style.display = "none";
+    document.getElementById("layananSection").style.display = "block";
+
+    layananDipilih = "";
+    paketDipilih = "";
+    hargaDipilih = "";
+
+    document.getElementById("layananSection").scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }
+}
+
+document.getElementById("customerForm").addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const nama = document.getElementById("nama").value.trim();
+  const username = document.getElementById("username").value.trim();
+  const catatan = document.getElementById("catatan").value.trim();
+
+  if (!nama || !username) {
+    alert("Mohon lengkapi nama dan username Roblox!");
+    return;
+  }
+
+  if (!layananDipilih || !paketDipilih || !hargaDipilih) {
+    alert("Silakan pilih paket terlebih dahulu!");
+    return;
+  }
+
+  const pesan =
+`HALO ADMIN WARNETOPIA!
+
+Saya ingin melakukan pemesanan.
+
+DETAIL PESANAN
+Layanan: ${layananDipilih}
+Paket: ${paketDipilih}
+Harga: ${hargaDipilih}
+
+DATA PEMBELI
+Nama Roblox: ${nama}
+Username Roblox: ${username}
+
+Metode Pembayaran: QRIS
+
+Catatan:
+${catatan || "-"}
+
+Mohon kirimkan QRIS untuk pembayaran.
+Terima kasih!`;
+
+  const link = "https://wa.me/" + ADMIN_WA +
+    "?text=" + encodeURIComponent(pesan);
+
+  window.open(link, "_blank");
+
+});
+</script>
+
+</body>
+</html>
